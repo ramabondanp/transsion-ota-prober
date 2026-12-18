@@ -3,4 +3,4 @@ product_base: "X6725C"
 model: "Infinix SMART 10 PLUS"
 android_version: "15"
 regions:
-  OP: "195001"
+  OP: "205005"

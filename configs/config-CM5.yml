@@ -3,6 +3,6 @@ product_base: "CM5"
 model: "TECNO CAMON 40 4G"
 android_version: "16"
 regions:
-  OP: "301550024"
+  OP: "301650014"
   TR: "301550024"
-  RU: "301550024"
+  RU: "301650014"

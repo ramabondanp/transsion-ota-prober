@@ -3,4 +3,4 @@ product_base: "AD11"
 model: "TECNO PHANTOM V Flip 5G"
 android_version: "15"
 regions:
-  GL: "150001"
+  GL: "160005"
